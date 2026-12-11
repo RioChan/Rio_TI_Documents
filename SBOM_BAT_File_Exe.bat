@@ -30,7 +30,7 @@ if not exist "%OUT_DIR%" mkdir "%OUT_DIR%"
 cd /d "%OUT_DIR%"
 
 :: Step 3: Scan SDK source directory with ScanCode Toolkit
-echo [3/7] Scanning SDK source directory (this takes ~3-5 minutes)...
+echo [3/7] Scanning SDK source directory (this takes somee minutes, depends on code size scale)...
 scancode -lcp -n 4 --spdx-tv mspm0_sdk.spdx "%SDK_PATH%\source"
 if errorlevel 1 (
     echo ERROR: ScanCode scan failed. Verify SDK_PATH: %SDK_PATH%\source
